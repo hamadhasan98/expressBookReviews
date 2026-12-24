@@ -1,0 +1,8 @@
+$ curl -s https://api.github.com/repos/hamadhasan98/expressBookReviews | grep -E '"(full_name|fork)"'
+
+  "full_name": "hamadhasan98/expressBookReviews",
+  "fork": true,
+    "full_name": "ibm-developer-skills-network/expressBookReviews",
+    "fork": false,
+    "full_name": "ibm-developer-skills-network/expressBookReviews",
+    "fork": false,

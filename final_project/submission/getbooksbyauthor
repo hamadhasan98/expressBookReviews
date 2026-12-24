@@ -1,0 +1,3 @@
+$ curl -s http://localhost:5000/author/Jane%20Austen
+
+{"8":{"author":"Jane Austen","title":"Pride and Prejudice","reviews":{}}}

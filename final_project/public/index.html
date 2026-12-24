@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BooksOnline</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>BooksOnline</h1>
+    <div id="signed-out">
+      <button type="button" class="plain" data-auth="login">Log in</button>
+      <button type="button" data-auth="register">Register</button>
+    </div>
+    <div id="signed-in" hidden>
+      <span>Signed in as <strong id="who"></strong></span>
+      <button type="button" class="plain" id="logout">Log out</button>
+    </div>
+  </header>
+
+  <main>
+    <form id="search" role="search">
+      <select id="field" aria-label="Search by">
+        <option value="title">Title</option>
+        <option value="author">Author</option>
+        <option value="isbn">ISBN</option>
+      </select>
+      <input id="query" type="search" aria-label="Search text" placeholder="Search books">
+      <button>Search</button>
+      <button type="button" class="plain" id="show-all">Show all</button>
+    </form>
+    <p id="status" role="status"></p>
+    <ul id="books"></ul>
+  </main>
+
+  <dialog id="auth" aria-labelledby="auth-title">
+    <form id="auth-form">
+      <h2 id="auth-title"></h2>
+      <label>Username
+        <input name="username" required autocomplete="username">
+      </label>
+      <label>Password
+        <input name="password" type="password" required>
+      </label>
+      <p id="auth-hint">Usernames need 3 to 30 characters, starting with a letter. Passwords need at least 8.</p>
+      <p id="auth-error" class="error" role="alert"></p>
+      <div class="actions">
+        <button type="button" class="plain" id="auth-cancel">Cancel</button>
+        <button id="auth-submit"></button>
+      </div>
+    </form>
+  </dialog>
+</body>
+</html>
